@@ -23,7 +23,7 @@ dependencies:
   # Local Storage
   shared_preferences: ^2.2.2
   path_provider: ^2.1.6
-  flutter_secure_storage: ^10.3.4
+  flutter_secure_storage: ^11.2.0
 
   # WebView for authenticated extraction
   webview_flutter: ^4.14.1
